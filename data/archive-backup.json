@@ -101,14 +101,54 @@
       "name": "أرشيف سنوات سابقة"
     }
   ],
-  "correspondences": [],
+  "correspondences": [
+    {
+      "id": "c-1797996159698",
+      "type": "وارد",
+      "number": "8888888",
+      "folderId": 1,
+      "date": "2026-12-23",
+      "entity": "8888888",
+      "subject": "8888888888",
+      "status": "مؤرشفة",
+      "archived": true,
+      "notes": ""
+    },
+    {
+      "id": "c-1797996122568",
+      "type": "وارد",
+      "number": "4643654674",
+      "folderId": 10,
+      "date": "2026-12-23",
+      "entity": "4353463464674",
+      "subject": "ergfdfhjgfhjf",
+      "status": "قيد المتابعة",
+      "archived": false,
+      "notes": ""
+    }
+  ],
   "visitors": [],
   "complaints": [],
   "auditLogs": [
     {
+      "action": "إضافة مراسلة (وارد) رقم 8888888 إلى ملف 1",
+      "user": "admin",
+      "time": "٢٣‏/١٢‏/٢٠٢٦، ٦:٢٢:٣٩ ص"
+    },
+    {
+      "action": "إضافة مراسلة (وارد) رقم 4643654674 إلى ملف 10",
+      "user": "admin",
+      "time": "٢٣‏/١٢‏/٢٠٢٦، ٦:٢٢:٠٢ ص"
+    },
+    {
+      "action": "حفظ إعدادات الربط مع GitHub (hysf2018/ddr)",
+      "user": "admin",
+      "time": "٢٣‏/١٢‏/٢٠٢٦، ٦:٢١:٣٤ ص"
+    },
+    {
       "action": "تهيئة نظام الأرشيف والمراسلات",
       "user": "admin",
-      "time": "٢٣‏/١٢‏/٢٠٢٦، ٦:٠٥:١٢ ص"
+      "time": "٢٣‏/١٢‏/٢٠٢٦، ٦:١٩:٥٦ ص"
     }
   ]
 }
